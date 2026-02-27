@@ -1,0 +1,16 @@
+# Pastas do C# / .NET
+[Bb]in/
+[Oo]bj/
+*.user
+*.userosscache
+*.sln.docstates
+tasks.db
+
+# Pastas do React / Node
+node_modules/
+dist/
+.env
+.DS_Store
+
+# Outros
+.vscode/

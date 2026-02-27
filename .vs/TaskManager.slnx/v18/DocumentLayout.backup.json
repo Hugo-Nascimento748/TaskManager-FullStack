@@ -1,0 +1,87 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\nasci\\OneDrive\\Documentos\\ProjetosC#\\TaskManager\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D0606BFF-01C2-4DA1-9613-1276EEDC1005}|TaskManager.API\\TaskManager.API.csproj|c:\\users\\nasci\\onedrive\\documentos\\projetosc#\\taskmanager\\taskmanager.api\\controllers\\taskscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0606BFF-01C2-4DA1-9613-1276EEDC1005}|TaskManager.API\\TaskManager.API.csproj|solutionrelative:taskmanager.api\\controllers\\taskscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0606BFF-01C2-4DA1-9613-1276EEDC1005}|TaskManager.API\\TaskManager.API.csproj|c:\\users\\nasci\\onedrive\\documentos\\projetosc#\\taskmanager\\taskmanager.api\\models\\taskitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0606BFF-01C2-4DA1-9613-1276EEDC1005}|TaskManager.API\\TaskManager.API.csproj|solutionrelative:taskmanager.api\\models\\taskitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0606BFF-01C2-4DA1-9613-1276EEDC1005}|TaskManager.API\\TaskManager.API.csproj|c:\\users\\nasci\\onedrive\\documentos\\projetosc#\\taskmanager\\taskmanager.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0606BFF-01C2-4DA1-9613-1276EEDC1005}|TaskManager.API\\TaskManager.API.csproj|solutionrelative:taskmanager.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0606BFF-01C2-4DA1-9613-1276EEDC1005}|TaskManager.API\\TaskManager.API.csproj|c:\\users\\nasci\\onedrive\\documentos\\projetosc#\\taskmanager\\taskmanager.api\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0606BFF-01C2-4DA1-9613-1276EEDC1005}|TaskManager.API\\TaskManager.API.csproj|solutionrelative:taskmanager.api\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\nasci\\OneDrive\\Documentos\\ProjetosC#\\TaskManager\\TaskManager.API\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "TaskManager.API\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\nasci\\OneDrive\\Documentos\\ProjetosC#\\TaskManager\\TaskManager.API\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "TaskManager.API\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T14:56:03.275Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TasksController.cs",
+              "DocumentMoniker": "C:\\Users\\nasci\\OneDrive\\Documentos\\ProjetosC#\\TaskManager\\TaskManager.API\\Controllers\\TasksController.cs",
+              "RelativeDocumentMoniker": "TaskManager.API\\Controllers\\TasksController.cs",
+              "ToolTip": "C:\\Users\\nasci\\OneDrive\\Documentos\\ProjetosC#\\TaskManager\\TaskManager.API\\Controllers\\TasksController.cs*",
+              "RelativeToolTip": "TaskManager.API\\Controllers\\TasksController.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACoAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T14:38:04.689Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TaskItem.cs",
+              "DocumentMoniker": "C:\\Users\\nasci\\OneDrive\\Documentos\\ProjetosC#\\TaskManager\\TaskManager.API\\Models\\TaskItem.cs",
+              "RelativeDocumentMoniker": "TaskManager.API\\Models\\TaskItem.cs",
+              "ToolTip": "C:\\Users\\nasci\\OneDrive\\Documentos\\ProjetosC#\\TaskManager\\TaskManager.API\\Models\\TaskItem.cs",
+              "RelativeToolTip": "TaskManager.API\\Models\\TaskItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T14:32:50.256Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\nasci\\OneDrive\\Documentos\\ProjetosC#\\TaskManager\\TaskManager.API\\Program.cs",
+              "RelativeDocumentMoniker": "TaskManager.API\\Program.cs",
+              "ToolTip": "C:\\Users\\nasci\\OneDrive\\Documentos\\ProjetosC#\\TaskManager\\TaskManager.API\\Program.cs",
+              "RelativeToolTip": "TaskManager.API\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T14:17:47.488Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
